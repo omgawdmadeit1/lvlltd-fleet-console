@@ -1,0 +1,15 @@
+node_modules
+.DS_Store
+dist
+.output
+.vercel/output
+.tanstack
+.env
+.env.*
+!.env.example
+*.log
+/tmp
+.pglite
+screenshots
+artifacts
+.node_modules.lock
